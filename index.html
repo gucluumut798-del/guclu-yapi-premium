@@ -1,0 +1,1507 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GÜÇLÜ YAPI | İzmir Menemen Mantolama - Boya - İzolasyon</title>
+  <meta name="description" content="GÜÇLÜ YAPI: İzmir ve Menemen’de mantolama, dış cephe boya, izolasyon ve tadilat hizmetleri. Ücretsiz keşif ve hızlı teklif." />
+  <meta name="keywords" content="İzmir mantolama, Menemen mantolama, dış cephe boya, izolasyon, çatı izolasyonu, fileli sıva, Güçlü Yapı" />
+  <meta name="author" content="GÜÇLÜ YAPI" />
+  <meta property="og:title" content="GÜÇLÜ YAPI | İzmir Menemen Mantolama - Boya - İzolasyon" />
+  <meta property="og:description" content="İzmir ve Menemen’de dış cephe boya, mantolama, izolasyon ve tadilat hizmetleri." />
+  <meta property="og:type" content="website" />
+
+  <style>
+    :root{
+      --black:#080808;
+      --dark:#111318;
+      --gold:#f4c430;
+      --gold2:#ffe48a;
+      --green:#25d366;
+      --bg:#f3efe6;
+      --text:#171717;
+      --muted:#657080;
+      --white:#fff;
+      --shadow:0 25px 70px rgba(0,0,0,.16);
+      --radius:28px;
+    }
+
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family:Arial, Helvetica, sans-serif;
+      background:var(--bg);
+      color:var(--text);
+      overflow-x:hidden;
+    }
+    a{text-decoration:none;color:inherit}
+    img{max-width:100%;display:block}
+
+    .topbar{
+      background:#000;
+      color:#fff;
+      text-align:center;
+      padding:9px 14px;
+      font-size:14px;
+    }
+    .topbar b{color:var(--gold)}
+
+    header{
+      position:sticky;
+      top:0;
+      z-index:1000;
+      background:rgba(8,8,8,.88);
+      backdrop-filter:blur(15px);
+      border-bottom:1px solid rgba(255,255,255,.10);
+    }
+
+    .nav{
+      max-width:1220px;
+      margin:auto;
+      padding:14px 20px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:20px;
+    }
+
+    .logo{
+      display:flex;
+      align-items:center;
+      gap:12px;
+      color:#fff;
+      font-size:25px;
+      font-weight:1000;
+      letter-spacing:.5px;
+      white-space:nowrap;
+    }
+    .logo-box{
+      width:45px;
+      height:45px;
+      border-radius:15px;
+      display:grid;
+      place-items:center;
+      background:linear-gradient(135deg,var(--gold),var(--gold2));
+      color:#111;
+      font-weight:1000;
+      box-shadow:0 12px 30px rgba(244,196,48,.30);
+    }
+    .logo span{color:var(--gold)}
+
+    nav{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+    .menu-btn{display:none;background:linear-gradient(135deg,var(--gold),var(--gold2));border:0;border-radius:14px;padding:10px 13px;font-weight:1000;color:#111;cursor:pointer}
+    nav a{
+      color:#fff;
+      padding:9px 11px;
+      border-radius:999px;
+      font-size:14px;
+      font-weight:800;
+      opacity:.92;
+      transition:.25s;
+    }
+    nav a:hover{background:rgba(244,196,48,.16);color:var(--gold2)}
+    .nav-btn{background:linear-gradient(135deg,var(--gold),var(--gold2));color:#111!important;opacity:1!important}
+
+    .btn{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:9px;
+      padding:14px 21px;
+      border-radius:999px;
+      font-weight:1000;
+      border:0;
+      cursor:pointer;
+      transition:.25s;
+      box-shadow:0 14px 32px rgba(0,0,0,.20);
+    }
+    .btn:hover{transform:translateY(-3px)}
+    .btn-gold{background:linear-gradient(135deg,var(--gold),var(--gold2));color:#111}
+    .btn-dark{background:#111;color:#fff}
+    .btn-green{background:linear-gradient(135deg,#25d366,#16b956);color:#fff}
+    .btn-glass{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(12px)}
+
+    .hero{
+      width:100%;
+      min-height:790px;
+      display:flex;
+      align-items:center;
+      position:relative;
+      overflow:hidden;
+      background:
+        linear-gradient(90deg,rgba(0,0,0,.96) 0%,rgba(0,0,0,.78) 43%,rgba(0,0,0,.38) 100%),
+        url("https://images.unsplash.com/photo-1503387762-592deb58ef4e5?auto=format&fit=crop&w=1900&q=90") center/cover no-repeat;
+      color:#fff;
+    }
+
+    .hero::before{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:
+        radial-gradient(circle at 18% 30%,rgba(244,196,48,.22),transparent 32%),
+        repeating-linear-gradient(90deg,rgba(255,255,255,.045) 0 1px,transparent 1px 120px);
+      pointer-events:none;
+      animation:glow 7s ease-in-out infinite;
+    }
+    @keyframes glow{0%,100%{opacity:1}50%{opacity:.75}}
+
+    .hero-inner{
+      width:100%;
+      max-width:1220px;
+      margin:auto;
+      padding:90px 20px;
+      display:grid;
+      grid-template-columns:1.15fr .85fr;
+      gap:42px;
+      align-items:center;
+      position:relative;
+      z-index:2;
+    }
+
+    .kicker{
+      display:inline-flex;
+      align-items:center;
+      gap:9px;
+      padding:10px 15px;
+      border-radius:999px;
+      background:rgba(255,255,255,.11);
+      border:1px solid rgba(255,255,255,.18);
+      backdrop-filter:blur(12px);
+      font-weight:900;
+      margin-bottom:20px;
+    }
+
+    h1{
+      margin:0;
+      max-width:850px;
+      font-size:clamp(44px,6vw,84px);
+      line-height:.96;
+      letter-spacing:-2.5px;
+      text-transform:uppercase;
+      font-weight:1000;
+      text-shadow:0 20px 60px rgba(0,0,0,.55);
+    }
+    h1 span{
+      background:linear-gradient(135deg,var(--gold),#fff0a6);
+      -webkit-background-clip:text;
+      background-clip:text;
+      color:transparent;
+    }
+    .hero p{
+      margin:24px 0 0;
+      color:rgba(255,255,255,.88);
+      font-size:20px;
+      line-height:1.75;
+      max-width:760px;
+    }
+    .hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+    .hero-tags{display:flex;gap:11px;flex-wrap:wrap;margin-top:24px}
+    .hero-tags div{padding:10px 14px;border-radius:999px;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.14);font-weight:900}
+
+    .hero-card{
+      border-radius:36px;
+      padding:28px;
+      background:linear-gradient(180deg,rgba(255,255,255,.16),rgba(255,255,255,.07));
+      border:1px solid rgba(255,255,255,.22);
+      backdrop-filter:blur(20px);
+      box-shadow:0 34px 100px rgba(0,0,0,.42);
+      position:relative;
+      overflow:hidden;
+    }
+    .hero-card::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at top right,rgba(244,196,48,.25),transparent 45%)}
+    .hero-card>*{position:relative}
+    .hero-card h3{margin:0 0 18px;font-size:28px}
+    .hero-list{display:grid;gap:13px}
+    .hero-list div{background:rgba(0,0,0,.25);border:1px solid rgba(255,255,255,.13);border-radius:20px;padding:16px;font-weight:900;border-left:5px solid var(--gold)}
+    .mini-stats{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin-top:18px}
+    .mini-stats div{background:rgba(255,255,255,.11);border:1px solid rgba(255,255,255,.14);border-radius:22px;padding:18px;text-align:center;font-weight:900}
+    .mini-stats strong{display:block;color:var(--gold);font-size:34px;margin-bottom:4px}
+
+    section{max-width:1220px;margin:0 auto;padding:78px 20px;scroll-margin-top:90px}
+    .card{
+      background:rgba(255,255,255,.88);
+      border:1px solid rgba(255,255,255,.75);
+      border-radius:var(--radius);
+      box-shadow:var(--shadow);
+      overflow:hidden;
+      position:relative;
+    }
+    .card::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 100% 0,rgba(244,196,48,.18),transparent 32%);pointer-events:none}
+    .pad{padding:46px;position:relative}
+
+    .section-head{text-align:center;max-width:850px;margin:0 auto 38px}
+    .eyebrow{display:inline-flex;background:rgba(244,196,48,.18);color:#806400;border:1px solid rgba(244,196,48,.25);font-weight:1000;border-radius:999px;padding:9px 14px;font-size:13px;letter-spacing:.5px;margin-bottom:14px}
+    .title{font-size:clamp(32px,4.4vw,54px);line-height:1.05;letter-spacing:-1.3px;margin:0 0 14px;color:#111}
+    .lead{font-size:18px;line-height:1.75;color:#5b6471;margin:0;max-width:780px}
+    .section-head .lead{margin:auto}
+
+    .split{display:grid;grid-template-columns:.95fr 1.05fr;gap:34px;align-items:center}
+    .about-img{min-height:430px;border-radius:32px;background:linear-gradient(135deg,rgba(0,0,0,.74),rgba(0,0,0,.20)),url("https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1600&q=85") center/cover no-repeat;box-shadow:0 26px 70px rgba(0,0,0,.20);border:8px solid #fff;position:relative;overflow:hidden}
+    .about-img::after{content:"GÜÇLÜ YAPI";position:absolute;left:24px;bottom:24px;color:#fff;font-size:38px;font-weight:1000;text-shadow:0 15px 40px rgba(0,0,0,.70)}
+
+    .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}
+    .stat{background:linear-gradient(135deg,#0b0c0f,#20232b);color:#fff;border-radius:26px;padding:24px;box-shadow:0 18px 45px rgba(0,0,0,.16);position:relative;overflow:hidden}
+    .stat::before{content:"";position:absolute;width:130px;height:130px;border-radius:50%;right:-50px;top:-50px;background:rgba(244,196,48,.18)}
+    .stat strong{display:block;color:var(--gold);font-size:38px;margin-bottom:7px;position:relative}.stat span{position:relative;font-weight:900}
+
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .service{background:#fff;border:1px solid rgba(0,0,0,.06);border-radius:28px;padding:28px;box-shadow:0 18px 45px rgba(0,0,0,.07);transition:.25s;position:relative;overflow:hidden;min-height:235px}
+    .service:hover{transform:translateY(-8px);box-shadow:0 28px 70px rgba(0,0,0,.13)}
+    .icon{width:64px;height:64px;border-radius:22px;display:grid;place-items:center;background:linear-gradient(135deg,var(--gold),var(--gold2));font-size:31px;margin-bottom:18px;box-shadow:0 12px 30px rgba(244,196,48,.25)}
+    .service h3{margin:0 0 10px;font-size:23px}.service p{margin:0;color:#5b6471;line-height:1.65}.service a{font-weight:1000;color:#111}
+
+    .brand-wrap{display:grid;grid-template-columns:1fr 1fr;gap:22px;max-width:820px;margin:auto}
+    .brand{min-height:190px;border-radius:32px;background:#fff;border:1px solid rgba(0,0,0,.06);box-shadow:0 20px 55px rgba(0,0,0,.08);display:grid;place-items:center;position:relative;overflow:hidden;padding:28px}
+    .brand::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at top right,rgba(244,196,48,.20),transparent 52%)}
+    .brand img{max-height:105px;position:relative;z-index:1}.fallback{font-size:38px;font-weight:1000;position:relative;z-index:1}
+
+    .process{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+    .step{background:#fff;border-radius:28px;padding:28px;border:1px solid rgba(0,0,0,.06);box-shadow:0 16px 40px rgba(0,0,0,.07)}
+    .step b{width:48px;height:48px;display:grid;place-items:center;background:#111;color:var(--gold);border-radius:18px;font-size:20px;margin-bottom:16px;box-shadow:0 12px 30px rgba(0,0,0,.18)}
+    .step h3{margin:0 0 9px;font-size:22px}.step p{margin:0;color:#5b6471;line-height:1.65}
+
+    .gold-band{background:linear-gradient(135deg,#0b0c0f,#20232b);border-radius:38px;padding:48px;display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:center;color:#fff;box-shadow:var(--shadow);position:relative;overflow:hidden}
+    .gold-band::before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;right:-130px;top:-160px;background:rgba(244,196,48,.18)}
+    .gold-band h2{position:relative;margin:0 0 10px;font-size:clamp(32px,4.4vw,54px);letter-spacing:-1.2px;line-height:1.05}.gold-band p{position:relative;margin:0;color:rgba(255,255,255,.78);line-height:1.7;font-size:18px}.gold-band .btn{justify-self:end;position:relative}
+
+    .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+    .gallery img{width:100%;height:275px;object-fit:cover;border-radius:28px;box-shadow:0 18px 45px rgba(0,0,0,.13);cursor:pointer;transition:.28s;border:5px solid #fff;background:#ddd}
+    .gallery img:nth-child(1),.gallery img:nth-child(6){grid-column:span 2;height:330px}.gallery img:hover{transform:scale(1.035) translateY(-4px);box-shadow:0 28px 70px rgba(0,0,0,.20)}
+
+    .video-box{max-width:860px;margin:0 auto 26px;border-radius:34px;overflow:hidden;background:#111;border:10px solid #fff;box-shadow:0 26px 75px rgba(0,0,0,.20)}.video-box video{width:100%;display:block;max-height:480px;object-fit:contain}
+
+    .reviews-summary{max-width:900px;margin:0 auto 28px;background:linear-gradient(135deg,#0a0b0d,#22252c);color:#fff;border-radius:34px;padding:34px;text-align:center;box-shadow:0 24px 65px rgba(0,0,0,.20)}.score{font-size:50px;font-weight:1000;color:var(--gold);margin-top:8px}
+    .form{max-width:820px;margin:26px auto 0;background:#fff;border-radius:32px;padding:30px;border:1px solid rgba(0,0,0,.06);box-shadow:0 18px 50px rgba(0,0,0,.08)}.form h3{text-align:center;font-size:26px;margin:0 0 16px}.form input,.form textarea,.form select{width:100%;border:1px solid #d9dde5;border-radius:18px;padding:16px;font-size:15px;margin:8px 0;background:#fbfbfb;outline:none}.form input:focus,.form textarea:focus,.form select:focus{border-color:var(--gold);box-shadow:0 0 0 4px rgba(244,196,48,.17);background:#fff}.form button{width:100%;margin-top:10px}
+    .reviews-list{display:grid;gap:16px;max-width:950px;margin:30px auto 0}.review-card{background:#fff;border-radius:26px;padding:24px;border-left:7px solid var(--gold);box-shadow:0 16px 40px rgba(0,0,0,.08)}.review-card h4{margin:0 0 8px;font-size:20px}.review-card p{margin:9px 0;color:#4b5563;line-height:1.65}
+
+    .contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:28px}.contact-card{background:#fff;border-radius:30px;padding:28px;border:1px solid rgba(0,0,0,.06);box-shadow:0 18px 45px rgba(0,0,0,.08);position:relative;overflow:hidden}.contact-card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:8px;background:linear-gradient(var(--green),#8df0b2)}.contact-card h3{margin:0 0 10px;font-size:24px}.contact-card a{font-weight:1000;color:#111}.contact-card a:hover{color:var(--green)}.map{border:10px solid #fff;border-radius:34px;overflow:hidden;box-shadow:0 25px 75px rgba(0,0,0,.18)}.map iframe{width:100%;height:380px;border:0;display:block}
+
+    footer{background:#050505;color:#fff;text-align:center;padding:38px 18px;margin-top:50px}footer b{color:var(--gold)}
+    .float-whatsapp{position:fixed;right:18px;bottom:18px;width:65px;height:65px;border-radius:50%;background:linear-gradient(135deg,#25d366,#16b954);color:#fff;display:flex;align-items:center;justify-content:center;font-size:30px;z-index:1000;box-shadow:0 18px 42px rgba(0,0,0,.28)}
+    .modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,.74);display:none;align-items:center;justify-content:center;z-index:2000;padding:18px}.modal{background:#fff;width:100%;max-width:450px;border-radius:30px;padding:28px;box-shadow:0 28px 80px rgba(0,0,0,.38)}.modal h3{text-align:center;margin:0 0 10px;font-size:26px}.modal p{text-align:center;color:#666;margin-top:0}.modal button{width:100%;margin:7px 0}
+    .image-modal{position:fixed;inset:0;background:rgba(0,0,0,.92);display:none;align-items:center;justify-content:center;z-index:3000;padding:20px}.image-modal img{max-width:92%;max-height:88%;border-radius:22px;box-shadow:0 28px 90px rgba(0,0,0,.50)}.image-modal span{position:absolute;top:18px;right:30px;color:#fff;font-size:50px;cursor:pointer}
+    .reveal{opacity:0;transform:translateY(22px);transition:.75s ease}.reveal.visible{opacity:1;transform:translateY(0)}
+
+    @media(max-width:980px){.menu-btn{display:block}nav{display:none;position:absolute;top:72px;left:14px;right:14px;background:rgba(8,8,8,.96);border:1px solid rgba(255,255,255,.12);border-radius:22px;padding:14px;box-shadow:0 20px 60px rgba(0,0,0,.35)}nav.active{display:grid}nav a{text-align:center}.nav{.hero-inner,.split,.gold-band{grid-template-columns:1fr}.hero{min-height:auto}.stats,.grid,.process,.gallery,.contact-grid{grid-template-columns:repeat(2,1fr)}.gallery img:nth-child(1),.gallery img:nth-child(6){grid-column:span 1;height:275px}.pad{padding:32px 20px}.gold-band .btn{justify-self:start}}
+    @media(max-width:620px){.hero-actions .btn{width:100%}.hero-tags{display:grid}.mini-stats,.stats,.grid,.process,.gallery,.brand-wrap,.contact-grid{grid-template-columns:1fr}.pad{padding:28px 16px}section{padding:58px 14px}.gold-band{padding:34px 22px}.nav{padding:13px 14px}.logo{font-size:21px}.logo-box{width:38px;height:38px}.about-img{min-height:320px}.about-img::after{font-size:28px}.gallery img{height:260px}h1{letter-spacing:-1.3px}}
+  
+
+    /* ===== PLUS +++ PREMIUM EFFECT PACK ===== */
+    .premium-badge{
+      margin-top:20px;
+      padding:18px;
+      border-radius:24px;
+      background:rgba(255,255,255,.09);
+      border:1px solid rgba(255,255,255,.16);
+      backdrop-filter:blur(18px);
+      font-weight:1000;
+      display:inline-flex;
+      align-items:center;
+      gap:12px;
+      box-shadow:0 18px 45px rgba(0,0,0,.22);
+    }
+
+    .hero-card,.service,.stat,.step,.brand,.contact-card{
+      transform-style:preserve-3d;
+      will-change:transform;
+    }
+
+    .hero-card:hover,.service:hover,.stat:hover,.step:hover,.brand:hover,.contact-card:hover{
+      box-shadow:0 35px 90px rgba(0,0,0,.22);
+    }
+
+    .service:hover{background:linear-gradient(180deg,#fff,#fff7df)}
+    .brand:hover img,.gallery img:hover{filter:brightness(1.06) contrast(1.06) saturate(1.08)}
+
+    .hero::before{animation:cinemaGlow 8s ease-in-out infinite}
+    @keyframes cinemaGlow{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.72;transform:scale(1.035)}}
+
+    .btn-gold,.nav-btn,.logo-box{position:relative;overflow:hidden}
+    .btn-gold::after,.nav-btn::after,.logo-box::after{
+      content:"";
+      position:absolute;
+      inset:-40%;
+      background:linear-gradient(120deg,transparent,rgba(255,255,255,.55),transparent);
+      transform:translateX(-120%) rotate(20deg);
+      animation:shine 4s ease-in-out infinite;
+    }
+    @keyframes shine{0%,70%{transform:translateX(-120%) rotate(20deg)}100%{transform:translateX(120%) rotate(20deg)}}
+
+    .stat strong.counting{text-shadow:0 0 28px rgba(244,196,48,.45)}
+    .gallery img{animation:softFloat 7s ease-in-out infinite}
+    .gallery img:nth-child(even){animation-delay:1.2s}
+    @keyframes softFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+
+    .float-whatsapp{animation:whatsPulse 1.8s infinite}
+    @keyframes whatsPulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.42),0 18px 42px rgba(0,0,0,.28)}70%{box-shadow:0 0 0 16px rgba(37,211,102,0),0 18px 42px rgba(0,0,0,.28)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0),0 18px 42px rgba(0,0,0,.28)}}
+
+
+    /* ===== GÜÇLÜ SATIŞ PAKETİ ===== */
+    .trust-strip{
+      max-width:1220px;
+      margin:-42px auto 0;
+      padding:0 20px;
+      position:relative;
+      z-index:5;
+    }
+
+    .trust-strip-inner{
+      background:#fff;
+      border-radius:26px;
+      box-shadow:0 22px 65px rgba(0,0,0,.18);
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      overflow:hidden;
+      border:1px solid rgba(0,0,0,.06);
+    }
+
+    .trust-box{
+      padding:22px;
+      text-align:center;
+      border-right:1px solid #eee;
+      font-weight:900;
+    }
+
+    .trust-box:last-child{border-right:0}
+    .trust-box span{display:block;font-size:28px;margin-bottom:8px}
+
+    .before-after{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:18px;
+      margin-top:22px;
+    }
+
+    .ba-card{
+      border-radius:28px;
+      overflow:hidden;
+      background:#111;
+      box-shadow:0 18px 45px rgba(0,0,0,.14);
+      position:relative;
+      min-height:330px;
+    }
+
+    .ba-card img{
+      width:100%;
+      height:330px;
+      object-fit:cover;
+      opacity:.86;
+      transition:.3s;
+    }
+
+    .ba-card:hover img{transform:scale(1.05);opacity:1}
+
+    .ba-label{
+      position:absolute;
+      left:18px;
+      top:18px;
+      background:rgba(0,0,0,.72);
+      color:#fff;
+      padding:10px 14px;
+      border-radius:999px;
+      font-weight:1000;
+      backdrop-filter:blur(10px);
+    }
+
+    .ba-label.gold{background:linear-gradient(135deg,var(--gold),var(--gold2));color:#111}
+
+    .faq-grid{
+      display:grid;
+      grid-template-columns:repeat(2,1fr);
+      gap:18px;
+    }
+
+    .faq-item{
+      background:#fff;
+      border-radius:24px;
+      padding:24px;
+      box-shadow:0 16px 40px rgba(0,0,0,.07);
+      border:1px solid rgba(0,0,0,.06);
+    }
+
+    .faq-item h3{margin:0 0 10px;font-size:20px}
+    .faq-item p{margin:0;color:#5b6471;line-height:1.65}
+
+    .bottom-cta{
+      position:fixed;
+      left:50%;
+      bottom:18px;
+      transform:translateX(-50%);
+      z-index:999;
+      background:rgba(8,8,8,.88);
+      color:#fff;
+      border:1px solid rgba(255,255,255,.14);
+      backdrop-filter:blur(16px);
+      border-radius:999px;
+      padding:10px 12px 10px 18px;
+      display:flex;
+      align-items:center;
+      gap:12px;
+      box-shadow:0 18px 45px rgba(0,0,0,.32);
+      font-weight:900;
+    }
+
+    .bottom-cta a{
+      background:linear-gradient(135deg,var(--gold),var(--gold2));
+      color:#111;
+      padding:11px 15px;
+      border-radius:999px;
+      font-weight:1000;
+    }
+
+    .float-whatsapp{right:18px;bottom:92px}
+
+    @media(max-width:800px){
+      .trust-strip{margin:18px auto 0}
+      .trust-strip-inner,.before-after,.faq-grid{grid-template-columns:1fr}
+      .trust-box{border-right:0;border-bottom:1px solid #eee}
+      .bottom-cta{left:12px;right:12px;bottom:12px;transform:none;border-radius:22px;justify-content:space-between;font-size:13px}
+      .float-whatsapp{bottom:88px}
+    }
+
+
+    /* ===== HİZMET BİLGİ POPUP ===== */
+    .service{cursor:pointer}
+
+    .service-modal{
+      position:fixed;
+      inset:0;
+      background:rgba(0,0,0,.78);
+      display:none;
+      align-items:center;
+      justify-content:center;
+      z-index:99999;
+      padding:20px;
+      backdrop-filter:blur(10px);
+    }
+
+    .service-modal-content{
+      background:#fff;
+      max-width:850px;
+      width:100%;
+      border-radius:34px;
+      overflow:hidden;
+      box-shadow:0 35px 100px rgba(0,0,0,.45);
+      animation:servicePopup .28s ease;
+      position:relative;
+    }
+
+    @keyframes servicePopup{
+      from{transform:scale(.92) translateY(20px);opacity:0}
+      to{transform:scale(1) translateY(0);opacity:1}
+    }
+
+    .service-modal-top{
+      height:285px;
+      background:center/cover no-repeat;
+      position:relative;
+    }
+
+    .service-modal-top::after{
+      content:"";
+      position:absolute;
+      inset:0;
+      background:linear-gradient(180deg,rgba(0,0,0,.15),rgba(0,0,0,.72));
+    }
+
+    .service-modal-close{
+      position:absolute;
+      top:18px;
+      right:24px;
+      width:46px;
+      height:46px;
+      border-radius:50%;
+      background:rgba(0,0,0,.58);
+      color:white;
+      display:grid;
+      place-items:center;
+      font-size:34px;
+      cursor:pointer;
+      z-index:3;
+      border:1px solid rgba(255,255,255,.22);
+    }
+
+    .service-modal-title{
+      position:absolute;
+      left:30px;
+      bottom:25px;
+      z-index:2;
+      color:white;
+    }
+
+    .service-modal-title span{
+      display:inline-flex;
+      background:linear-gradient(135deg,var(--gold),var(--gold2));
+      color:#111;
+      padding:8px 13px;
+      border-radius:999px;
+      font-weight:1000;
+      margin-bottom:10px;
+    }
+
+    .service-modal-title h2{
+      margin:0;
+      font-size:42px;
+      letter-spacing:-1px;
+    }
+
+    .service-modal-body{
+      padding:30px;
+    }
+
+    .service-modal-body p{
+      color:#4b5563;
+      line-height:1.8;
+      font-size:17px;
+      margin-top:0;
+    }
+
+    .service-detail-grid{
+      display:grid;
+      grid-template-columns:repeat(2,1fr);
+      gap:14px;
+      margin:20px 0;
+    }
+
+    .service-detail-item{
+      background:#f8f8f8;
+      border-radius:18px;
+      padding:15px;
+      font-weight:800;
+      color:#333;
+      border-left:5px solid var(--gold);
+    }
+
+    .service-modal-actions{
+      display:flex;
+      gap:12px;
+      flex-wrap:wrap;
+      margin-top:20px;
+    }
+
+    @media(max-width:650px){
+      .service-modal-top{height:230px}
+      .service-modal-title h2{font-size:31px}
+      .service-detail-grid{grid-template-columns:1fr}
+      .service-modal-actions .btn{width:100%}
+    }
+
+
+    /* ===== POPUP BOYUT DÜZELTME ===== */
+    #garantiHizmetModal{
+      overflow-y:auto!important;
+      align-items:center!important;
+    }
+
+    .garanti-modal-box{
+      max-width:760px!important;
+      max-height:88vh!important;
+      overflow-y:auto!important;
+      border-radius:26px!important;
+    }
+
+    .garanti-modal-img{
+      height:190px!important;
+    }
+
+    .garanti-title{
+      left:24px!important;
+      bottom:20px!important;
+    }
+
+    .garanti-title h2{
+      font-size:34px!important;
+    }
+
+    .garanti-title span{
+      font-size:13px!important;
+      padding:7px 12px!important;
+    }
+
+    .garanti-body{
+      padding:24px!important;
+    }
+
+    .garanti-body p{
+      font-size:16px!important;
+      line-height:1.65!important;
+      margin-bottom:16px!important;
+    }
+
+    .garanti-list{
+      grid-template-columns:repeat(2,1fr)!important;
+      gap:10px!important;
+      margin:14px 0!important;
+    }
+
+    .garanti-list div{
+      padding:12px 14px!important;
+      border-radius:14px!important;
+      font-size:14px!important;
+      line-height:1.45!important;
+    }
+
+    .garanti-actions{
+      margin-top:14px!important;
+    }
+
+    .garanti-btn{
+      padding:12px 16px!important;
+      font-size:14px!important;
+    }
+
+    @media(max-width:650px){
+      .garanti-modal-box{
+        max-width:94vw!important;
+        max-height:86vh!important;
+      }
+      .garanti-modal-img{
+        height:160px!important;
+      }
+      .garanti-title h2{
+        font-size:28px!important;
+      }
+      .garanti-body{
+        padding:18px!important;
+      }
+      .garanti-list{
+        grid-template-columns:1fr!important;
+      }
+    }
+</style>
+</head>
+<body>
+  <div id="loader" style="position:fixed;inset:0;background:#050505;color:white;z-index:99999;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:12px">
+    <div style="width:58px;height:58px;border-radius:18px;background:linear-gradient(135deg,#f4c430,#ffe48a);display:grid;place-items:center;color:#111;font-weight:1000;font-size:20px">GY</div>
+    <b>GÜÇLÜ YAPI yükleniyor...</b>
+  </div>
+
+  <div class="topbar">⭐ <b>42 Yıllık Ustalık</b> • DYO & Jotun Satış / Uygulama Bayisi • İzmir / Menemen • Ücretsiz Keşif</div>
+
+  <header>
+    <div class="nav">
+      <a href="#" class="logo" id="siteTitle"><span class="logo-box">GY</span> GÜÇLÜ <span>YAPI</span></a>
+      <button class="menu-btn" onclick="toggleMenu()">☰ Menü</button>
+      <nav id="mobileNav">
+        <a href="#hakkimizda">Hakkımızda</a>
+        <a href="#hizmetler">Hizmetler</a>
+        <a href="#markalar">Markalar</a>
+        <a href="#surec">Süreç</a>
+        <a href="#projeler">Projeler</a>
+        <a href="#referanslar">Referanslar</a>
+        <a href="#yorumlar">Yorumlar</a>
+        <a class="nav-btn" href="#teklifal">Teklif Al</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="anasayfa">
+      <div class="hero-inner">
+        <div>
+          <div class="kicker">🏗️ İzmir ve Ege Bölgesi Profesyonel Cephe Çözümleri</div>
+          <h1>Binanıza <span>güçlü</span> bir kimlik kazandırın.</h1>
+          <p>Dış cephe boya, mantolama, fileli sıva, izolasyon ve tadilat uygulamalarında temiz işçilik, doğru malzeme ve güvenilir teslim anlayışıyla çalışıyoruz.</p>
+
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="#teklifal">📞 Ücretsiz Keşif Al</a>
+            <a class="btn btn-glass" href="#projeler">🏢 Projeleri İncele</a>
+            <a class="btn btn-green" href="https://wa.me/905013242145" target="_blank">💬 WhatsApp</a>
+          </div>
+
+          <div class="premium-badge">🏆 İzmir Premium Mantolama & Cephe Ekibi</div>
+
+          <div class="hero-tags">
+            <div>✅ Temiz İşçilik</div>
+            <div>✅ Kaliteli Malzeme</div>
+            <div>✅ Zamanında Teslim</div>
+            <div>✅ Kurumsal Teklif</div>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <h3>Premium Uygulama Standartları</h3>
+          <div class="hero-list">
+            <div>🎨 Dış cephe boya ve mantolama sistemleri</div>
+            <div>💧 Çatı, teras ve su izolasyon çözümleri</div>
+            <div>🏢 Apartman ve site projelerinde tecrübeli ekip</div>
+            <div>📋 Keşif sonrası net ve düzenli teklif</div>
+          </div>
+          <div class="mini-stats">
+            <div><strong>42+</strong>Yıl</div>
+            <div><strong>250+</strong>Proje</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="trust-strip">
+      <div class="trust-strip-inner">
+        <div class="trust-box"><span>🏗️</span>Keşif & Teknik İnceleme</div>
+        <div class="trust-box"><span>🎨</span>Kaliteli Boya Uygulaması</div>
+        <div class="trust-box"><span>🧱</span>Mantolama & Fileli Sıva</div>
+        <div class="trust-box"><span>💧</span>Çatı & Su İzolasyonu</div>
+      </div>
+    </div>
+
+    <section id="hakkimizda" class="reveal">
+      <div class="card"><div class="pad split">
+        <div>
+          <div class="eyebrow">GÜVENİLİR USTA EKİBİ</div>
+          <h2 class="title">Sadece boya değil, binaya değer katan uygulama.</h2>
+          <p class="lead">GÜÇLÜ YAPI, İzmir ve Menemen merkezli olarak apartman, site ve bireysel yapılarda dış cephe, mantolama, boya, izolasyon ve tadilat uygulamaları yapan profesyonel bir ekiptir.</p>
+          <div class="stats">
+            <div class="stat"><strong>42+</strong><span>Yıllık Ustalık</span></div>
+            <div class="stat"><strong>250+</strong><span>Proje</span></div>
+            <div class="stat"><strong>100%</strong><span>Memnuniyet</span></div>
+            <div class="stat"><strong>2</strong><span>Güçlü Marka</span></div>
+          </div>
+        </div>
+        <div class="about-img"></div>
+      </div></div>
+    </section>
+
+    <section id="hizmetler" class="reveal">
+      <div class="card"><div class="pad">
+        <div class="section-head">
+          <div class="eyebrow">HİZMETLERİMİZ</div>
+          <h2 class="title">Binanız için üst seviye cephe çözümleri.</h2>
+          <p class="lead">Keşiften uygulamaya kadar her aşamada düzenli, temiz ve uzun ömürlü işçilik anlayışıyla hizmet veriyoruz.</p>
+        </div>
+        <div class="grid">
+          <div class="service" onclick="openServiceModal('Dış Cephe Boya','Dış cephe boya uygulaması; yüzey hazırlığı, tamirat, astar ve son kat boya işlemleriyle binanın hem estetik görünümünü hem de dış etkenlere karşı dayanımını artırır.','https://images.unsplash.com/photo-1503387762-592deb58ef4e5?auto=format&fit=crop&w=1200&q=85',['Yüzey temizliği ve tamirat','Astar uygulaması','2 kat dış cephe boya','Renk seçimi desteği'])"><div class="icon">🎨</div><h3>Dış Cephe Boya</h3><p>Yüzey hazırlığı, astar ve kaliteli boya uygulamasıyla dış cephelerde estetik ve dayanıklı sonuçlar.</p></div>
+          <div class="service" onclick="openServiceModal('Mantolama','Mantolama uygulaması; binada ısı kaybını azaltır, enerji tasarrufu sağlar ve dış cepheyi daha dayanıklı hale getirir. Doğru uygulama ile bina hem korunur hem de daha modern görünür.','https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=85',['Isı yalıtım levhası uygulaması','Fileli sıva sistemi','Dekoratif kaplama','Enerji tasarrufu'])"><div class="icon">🏢</div><h3>Mantolama</h3><p>Isı yalıtım sistemleriyle enerji tasarrufu, yaşam konforu ve bina değerinde artış sağlar.</p></div>
+          <div class="service" onclick="openServiceModal('Fileli Sıva','Fileli sıva uygulaması; cephedeki yüzeyi güçlendirir, çatlak riskini azaltır ve boya ya da dekoratif kaplama öncesi sağlam bir altyapı oluşturur.','https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1200&q=85',['PVC file uygulaması','Köşe koruma profilleri','Yüzey güçlendirme','Düzgün son kat altyapısı'])"><div class="icon">🧱</div><h3>Fileli Sıva</h3><p>Yüzey güçlendirme, çatlak önleme ve düzgün son kat görünümü için profesyonel fileli sıva.</p></div>
+          <div class="service" onclick="openServiceModal('İzolasyon','İzolasyon uygulamaları; çatı, teras ve su alanlarında yapıyı nem, su ve dış etkenlere karşı korumak için yapılır. Doğru izolasyon uzun vadede büyük masrafların önüne geçer.','https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85',['Çatı izolasyonu','Teras yalıtımı','Sürme izolasyon','Su sızıntılarına karşı koruma'])"><div class="icon">💧</div><h3>İzolasyon</h3><p>Çatı, teras, su yalıtımı ve sürme izolasyon uygulamalarıyla yapılarınızı koruma altına alırız.</p></div>
+          <div class="service" onclick="openServiceModal('İç Cephe Boya','İç cephe boya uygulaması; daire, merdiven boşluğu ve ortak alanlarda yüzey hazırlığı, tamirat ve kaliteli boya uygulamasıyla temiz ve ferah alanlar oluşturur.','https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=85',['Duvar tamiratı','Astar uygulaması','Silinebilir boya seçenekleri','Temiz teslim'])"><div class="icon">🏠</div><h3>İç Cephe Boya</h3><p>Daire, merdiven boşluğu ve ortak alanlarda temiz boya ve tamirat çalışmaları.</p></div>
+          <div class="service" onclick="openServiceModal('Tadilat & Tamirat','Tadilat ve tamirat işleri; apartman, site ve bireysel yapılarda bozulan, yıpranan veya yenilenmesi gereken alanların düzenli ve kaliteli şekilde onarılmasını kapsar.','https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1200&q=85',['Sıva ve yüzey tamiratı','Ortak alan yenileme','Çatı ve cephe onarımları','Düzenli iş teslimi'])"><div class="icon">🛠️</div><h3>Tadilat & Tamirat</h3><p>Apartman ve site ihtiyaçlarına uygun hızlı, düzenli ve kaliteli onarım çözümleri.</p></div>
+        </div>
+      </div></div>
+    </section>
+
+    <section id="markalar" class="reveal">
+      <div class="card"><div class="pad">
+        <div class="section-head">
+          <div class="eyebrow">KALİTELİ MALZEME</div>
+          <h2 class="title">Doğru ürün, doğru uygulama.</h2>
+          <p class="lead">Uygulamalarda güvenilir ve uzun ömürlü sonuç veren profesyonel ürünleri tercih ediyoruz.</p>
+        </div>
+        <div class="brand-wrap">
+          <div class="brand"><img src="dyo.png" alt="DYO" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"><div class="fallback" style="display:none">DYO</div></div>
+          <div class="brand"><img src="jotun.png" alt="Jotun" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"><div class="fallback" style="display:none">JOTUN</div></div>
+        </div>
+      </div></div>
+    </section>
+
+    <section id="surec" class="reveal">
+      <div class="card"><div class="pad">
+        <div class="section-head">
+          <div class="eyebrow">NASIL ÇALIŞIYORUZ?</div>
+          <h2 class="title">Keşiften teslime net süreç.</h2>
+          <p class="lead">İşin başından sonuna kadar anlaşılır, takip edilebilir ve düzenli bir süreçle ilerliyoruz.</p>
+        </div>
+        <div class="process">
+          <div class="step"><b>1</b><h3>Ücretsiz Keşif</h3><p>Binanız yerinde incelenir, ihtiyaçlar ve uygulama alanları belirlenir.</p></div>
+          <div class="step"><b>2</b><h3>Net Teklif</h3><p>Yapılacak iş kalemleri, malzeme ve ödeme şekli açık şekilde sunulur.</p></div>
+          <div class="step"><b>3</b><h3>Profesyonel Uygulama</h3><p>Yüzey hazırlığı, tamirat, astar, boya ve izolasyon uygulamaları titizlikle yapılır.</p></div>
+          <div class="step"><b>4</b><h3>Teslim & Kontrol</h3><p>İş bitiminde kontroller yapılır ve proje düzenli şekilde teslim edilir.</p></div>
+        </div>
+      </div></div>
+    </section>
+
+    <section class="reveal">
+      <div class="gold-band">
+        <div>
+          <h2>Binanız için üst düzey keşif ve teklif alın.</h2>
+          <p>Dış cephe boya, mantolama, izolasyon veya tadilat ihtiyacınız varsa bilgilerinizi gönderin, hızlıca dönüş yapalım.</p>
+        </div>
+        <a class="btn btn-gold" href="#teklifal">Hemen Teklif Al</a>
+      </div>
+    </section>
+
+    <section id="projeler" class="reveal">
+      <div class="card"><div class="pad">
+        <div class="section-head">
+          <div class="eyebrow">PROJELERİMİZ</div>
+          <h2 class="title">Vitrin işler, güçlü uygulamalar.</h2>
+          <p class="lead">Şimdilik demo görseller kullandım. Sen kendi proje fotoğraflarını koyunca site çok daha gerçek ve güçlü görünecek.</p>
+        </div>
+        <div class="gallery">
+          <img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=900&q=80" alt="Cephe uygulaması" onclick="openImage(this.src)">
+          <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80" alt="Bina dış cephe" onclick="openImage(this.src)">
+          <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=900&q=80" alt="İnşaat uygulama" onclick="openImage(this.src)">
+          <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e5?auto=format&fit=crop&w=900&q=80" alt="Cephe proje" onclick="openImage(this.src)">
+          <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=900&q=80" alt="Apartman yenileme" onclick="openImage(this.src)">
+          <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80" alt="İç cephe boya" onclick="openImage(this.src)">
+          <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=80" alt="Bina dış cephe" onclick="openImage(this.src)">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80" alt="Tadilat proje" onclick="openImage(this.src)">
+        </div>
+      </div></div>
+    </section>
+
+    <section id="oncesonra" class="reveal">
+      <div class="card"><div class="pad">
+        <div class="section-head">
+          <div class="eyebrow">ÖNCE / SONRA</div>
+          <h2 class="title">Binanızın değişimini gösterin.</h2>
+          <p class="lead">Buraya kendi eski ve yeni proje fotoğraflarınızı koyduğunuzda müşteriye en güçlü güveni verir.</p>
+        </div>
+        <div class="before-after">
+          <div class="ba-card">
+            <span class="ba-label">ÖNCE</span>
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80" alt="Önce görseli">
+          </div>
+          <div class="ba-card">
+            <span class="ba-label gold">SONRA</span>
+            <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=80" alt="Sonra görseli">
+          </div>
+        </div>
+      </div></div>
+    </section>
+
+    <section id="referanslar" class="reveal">
+      <div class="card"><div class="pad">
+        <div class="section-head">
+          <div class="eyebrow">REFERANSLAR</div>
+          <h2 class="title">Güven veren proje referansları.</h2>
+          <p class="lead">Çalışmalarımızdan bazı referans bilgilerimiz aşağıda yer almaktadır.</p>
+        </div>
+        <div class="grid">
+          <div class="service"><div class="icon">🏢</div><h3>Kaya Prestij Sitesi</h3><p><b>Onur Bey:</b> <a href="tel:+905448924911">0544 892 49 11</a><br>✔ Dış cephe boya ve mantolama<br>✔ Zamanında teslim</p></div>
+          <div class="service"><div class="icon">🏗️</div><h3>İkiztepe Sitesi</h3><p><b>Şaban Bey:</b> <a href="tel:+905373575833">0537 357 58 33</a><br>✔ Mantolama ve boya<br>✔ Müşteri memnuniyeti</p></div>
+          <div class="service"><div class="icon">🎨</div><h3>Değerli Apartmanı</h3><p><b>İhsan Bey:</b> <a href="tel:+905358106203">0535 810 62 03</a><br>✔ Dış cephe yenileme<br>✔ Kaliteli boya uygulaması</p></div>
+          <div class="service"><div class="icon">🛠️</div><h3>Karhan Apartmanı</h3><p><b>Kıymet Hanım:</b> <a href="tel:+905333477936">0533 347 79 36</a><br>✔ Dış cephe boya<br>✔ Temiz işçilik</p></div>
+          <div class="service"><div class="icon">🏠</div><h3>Yılmaz Apartmanı</h3><p><b>Bayram Bey:</b> <a href="tel:+905376313381">0537 631 33 81</a><br>✔ Mantolama ve boya<br>✔ Zamanında teslim</p></div>
+          <div class="service"><div class="icon">⭐</div><h3>Yeni Projeler</h3><p>Devam eden ve tamamlanan yeni işleriniz için bu alana yeni referanslar eklenebilir.</p></div>
+        </div>
+      </div></div>
+    </section>
+
+    <section id="yorumlar" class="reveal">
+      <div class="card"><div class="pad">
+        <div class="section-head">
+          <div class="eyebrow">MÜŞTERİ MEMNUNİYETİ</div>
+          <h2 class="title">Yorumlar ve değerlendirmeler.</h2>
+          <p class="lead">Müşterilerimizden gelen yorumlar ve değerlendirmeler.</p>
+        </div>
+        <div class="reviews-summary">
+          <div>⭐ Müşteri Memnuniyet Puanı</div>
+          <div class="score" id="ratingSummary">—</div>
+          <div id="ratingCount">—</div>
+        </div>
+        <div class="form">
+          <h3>Yorum Yap</h3>
+          <input type="text" id="name" placeholder="Adınız Soyadınız">
+          <textarea id="comment" rows="4" placeholder="Yorumunuz"></textarea>
+          <select id="rating"><option value="5">⭐⭐⭐⭐⭐ (5)</option><option value="4">⭐⭐⭐⭐ (4)</option><option value="3">⭐⭐⭐ (3)</option><option value="2">⭐⭐ (2)</option><option value="1">⭐ (1)</option></select>
+          <button class="btn btn-dark" onclick="submitReview()">Yorumu Gönder</button>
+          <p id="message" style="text-align:center;font-weight:bold"></p>
+        </div>
+        <div class="reviews-list" id="reviewsList"></div>
+      </div></div>
+    </section>
+
+    <section id="sss" class="reveal">
+      <div class="card"><div class="pad">
+        <div class="section-head">
+          <div class="eyebrow">SIK SORULAN SORULAR</div>
+          <h2 class="title">Müşterinin aklındaki sorulara net cevap.</h2>
+          <p class="lead">Bu bölüm siteyi daha güvenilir ve profesyonel gösterir.</p>
+        </div>
+        <div class="faq-grid">
+          <div class="faq-item"><h3>Keşif ücretli mi?</h3><p>İzmir ve Menemen çevresinde yapılacak işler için keşif ve ön görüşme ücretsiz olarak değerlendirilebilir.</p></div>
+          <div class="faq-item"><h3>Hangi işleri yapıyorsunuz?</h3><p>Dış cephe boya, mantolama, fileli sıva, iç cephe boya, çatı izolasyonu ve tadilat işleri yapıyoruz.</p></div>
+          <div class="faq-item"><h3>Teklif nasıl hazırlanır?</h3><p>Bina yerinde incelenir; m², kat sayısı, yüzey durumu ve kullanılacak malzemeye göre net teklif hazırlanır.</p></div>
+          <div class="faq-item"><h3>Malzeme seçimi nasıl yapılır?</h3><p>Binanın durumuna, güneş alma oranına ve uygulama ihtiyacına göre uygun boya, astar ve izolasyon ürünleri belirlenir.</p></div>
+        </div>
+      </div></div>
+    </section>
+
+    <section id="bolgeler" class="reveal">
+      <div class="card"><div class="pad">
+        <div class="section-head">
+          <div class="eyebrow">HİZMET BÖLGELERİ</div>
+          <h2 class="title">İzmir ve çevresinde hizmet veriyoruz.</h2>
+          <p class="lead">Başta Menemen olmak üzere İzmir genelinde dış cephe, mantolama, izolasyon ve boya işleriniz için keşif desteği sağlıyoruz.</p>
+        </div>
+        <div class="grid">
+          <div class="service"><div class="icon">📍</div><h3>Menemen</h3><p>Asarlık, Gölcük ve çevre mahallelerde hızlı keşif ve teklif.</p></div>
+          <div class="service"><div class="icon">📍</div><h3>Karşıyaka</h3><p>Apartman, site ve bina dış cephe yenileme uygulamaları.</p></div>
+          <div class="service"><div class="icon">📍</div><h3>Çiğli</h3><p>Mantolama, dış cephe boya ve izolasyon çözümleri.</p></div>
+          <div class="service"><div class="icon">📍</div><h3>Bayraklı</h3><p>Profesyonel boya, tadilat ve cephe uygulamaları.</p></div>
+          <div class="service"><div class="icon">📍</div><h3>Bornova</h3><p>Site ve apartman dış cephe işleri için keşif ve teklif.</p></div>
+          <div class="service"><div class="icon">📍</div><h3>İzmir Geneli</h3><p>Proje büyüklüğüne göre İzmir’in farklı bölgelerinde hizmet.</p></div>
+        </div>
+      </div></div>
+    </section>
+
+    <section id="teklifal" class="reveal">
+      <div class="card"><div class="pad">
+        <div class="section-head">
+          <div class="eyebrow">HIZLI TEKLİF</div>
+          <h2 class="title">Ücretsiz keşif ve teklif alın.</h2>
+          <p class="lead">Bilgilerinizi yazın, WhatsApp üzerinden bize gönderin. En kısa sürede dönüş sağlayalım.</p>
+        </div>
+        <div class="form">
+          <h3>Teklif Formu</h3>
+          <input type="text" id="offerName" placeholder="Ad Soyad">
+          <input type="tel" id="offerPhone" placeholder="Telefon (örn: 05xx xxx xx xx)">
+          <select id="offerService"><option value="Dış Cephe Boya">Dış Cephe Boya</option><option value="Mantolama (Isı Yalıtım)">Mantolama (Isı Yalıtım)</option><option value="Fileli Sıva">Fileli Sıva</option><option value="İç Cephe Boya">İç Cephe Boya</option><option value="İzolasyon">İzolasyon</option><option value="Tadilat & Tamirat">Tadilat & Tamirat</option></select>
+          <input type="text" id="offerLocation" placeholder="Adres / Mahalle (Menemen vb.)">
+          <textarea id="offerNote" rows="4" placeholder="Kısa açıklama (m², kat sayısı, yapılacak iş...)"></textarea>
+          <button class="btn btn-green" onclick="openOfferModal()">WhatsApp'tan Teklif Gönder</button>
+          <p id="offerMsg" style="text-align:center;font-weight:bold"></p>
+        </div>
+      </div></div>
+    </section>
+
+    <section id="iletisim" class="reveal">
+      <div class="card"><div class="pad">
+        <div class="section-head">
+          <div class="eyebrow">BİZE ULAŞIN</div>
+          <h2 class="title">İletişim</h2>
+          <p class="lead">Telefonla arayabilir veya WhatsApp üzerinden hızlıca mesaj gönderebilirsiniz.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-card"><h3>Abdullah Güçlü</h3><p>📞 <a href="tel:+905013242145">0501 324 21 45</a></p><a class="btn btn-green" href="https://wa.me/905013242145" target="_blank">WhatsApp</a></div>
+          <div class="contact-card"><h3>Hamza Güçlü</h3><p>📞 <a href="tel:+905354176251">0535 417 62 51</a></p><a class="btn btn-green" href="https://wa.me/905354176251" target="_blank">WhatsApp</a></div>
+          <div class="contact-card"><h3>Sertip Güçlü</h3><p>📞 <a href="tel:+905073541360">0507 354 13 60</a></p><a class="btn btn-green" href="https://wa.me/905073541360" target="_blank">WhatsApp</a></div>
+        </div>
+        <p style="text-align:center;font-size:17px"><b>Adres:</b> İzmir Menemen Asarlık Gölcük Mahallesi 9401 Sokak No: 6</p>
+        <div class="map"><iframe title="GÜÇLÜ YAPI Konum" src="https://www.google.com/maps?q=Izmir%20Menemen%20Asarl%C4%B1k%20G%C3%B6lc%C3%BCk%20Mahallesi%209401%20Sokak%20No%206&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+      </div></div>
+    </section>
+  </main>
+
+  <footer>
+    <div style="max-width:1220px;margin:auto;display:grid;grid-template-columns:1.2fr .8fr .8fr;gap:24px;text-align:left;align-items:start">
+      <div>
+        <h2 style="margin:0 0 10px;color:#fff">GÜÇLÜ <b>YAPI</b></h2>
+        <p style="line-height:1.7;color:rgba(255,255,255,.75)">İzmir ve Menemen’de dış cephe boya, mantolama, izolasyon ve tadilat uygulamalarında profesyonel çözümler.</p>
+      </div>
+      <div>
+        <h3 style="color:var(--gold);margin-top:0">Hizmetler</h3>
+        <p>Dış Cephe Boya<br>Mantolama<br>Fileli Sıva<br>İzolasyon</p>
+      </div>
+      <div>
+        <h3 style="color:var(--gold);margin-top:0">İletişim</h3>
+        <p>📞 0501 324 21 45<br>📍 İzmir / Menemen<br>💬 WhatsApp ile teklif al</p>
+      </div>
+    </div>
+    <p style="text-align:center;margin-top:26px">© 2026 <b>GÜÇLÜ YAPI</b> - Tüm Hakları Saklıdır.</p>
+  </footer>
+  <div class="bottom-cta">
+    <span>Binanız için ücretsiz keşif alın</span>
+    <a href="#teklifal">Teklif Al</a>
+  </div>
+
+  <a class="float-whatsapp" href="https://wa.me/905013242145" target="_blank" aria-label="WhatsApp">💬</a>
+
+  <div id="serviceModal" class="service-modal" onclick="closeServiceModal()">
+    <div class="service-modal-content" onclick="event.stopPropagation()">
+      <span class="service-modal-close" onclick="closeServiceModal()">&times;</span>
+      <div class="service-modal-top" id="serviceModalImage">
+        <div class="service-modal-title">
+          <span>GÜÇLÜ YAPI HİZMETİ</span>
+          <h2 id="serviceModalTitle">Hizmet Başlığı</h2>
+        </div>
+      </div>
+      <div class="service-modal-body">
+        <p id="serviceModalText">Hizmet açıklaması burada yer alır.</p>
+        <div class="service-detail-grid" id="serviceModalDetails"></div>
+        <div class="service-modal-actions">
+          <a class="btn btn-gold" href="#teklifal" onclick="closeServiceModal()">📞 Bu Hizmet İçin Teklif Al</a>
+          <a class="btn btn-green" href="https://wa.me/905013242145" target="_blank">💬 WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="offerModal" class="modal-overlay" onclick="closeOfferModal()"><div class="modal" onclick="event.stopPropagation()"><h3>Teklifi Kime Gönderelim?</h3><p>Bir numara seç, WhatsApp otomatik açılsın.</p><button class="btn btn-dark" onclick="sendOfferTo('905013242145')">Abdullah Güçlü'ye Gönder</button><button class="btn btn-dark" onclick="sendOfferTo('905354176251')">Hamza Güçlü'ye Gönder</button><button class="btn btn-dark" onclick="sendOfferTo('905073541360')">Sertip Güçlü'ye Gönder</button><button class="btn" onclick="closeOfferModal()">Kapat</button></div></div>
+  <div id="imageModal" class="image-modal" onclick="closeImage()"><span onclick="closeImage()">&times;</span><img id="modalImage" src="" alt="Büyük görsel"></div>
+
+  <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-firestore-compat.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+  <script>
+    const firebaseConfig = {apiKey:"AIzaSyC27AifURLUgesVrR5K3Prz8a0rwIKdA34",authDomain:"guclu-yapi-af539.firebaseapp.com",projectId:"guclu-yapi-af539",storageBucket:"guclu-yapi-af539.firebasestorage.app",messagingSenderId:"33090753604",appId:"1:33090753604:web:a0a1fb8b0f98ea24561811"};
+    firebase.initializeApp(firebaseConfig);
+    const db = firebase.firestore();
+    emailjs.init("p8FbPr-5tKovhqabe");
+
+    async function sendReviewEmail(name,rating,message){try{await emailjs.send("service_11g0f2n","template_55liydm",{name,rating,message});}catch(error){console.error("Mail hatası:",error);}}
+
+    let isAdmin = localStorage.getItem("isAdmin") === "1";
+    let clickCount = 0;
+    document.getElementById("siteTitle").addEventListener("click",function(e){clickCount++;if(clickCount>=5){e.preventDefault();clickCount=0;const pass=prompt("Admin şifresi:");if(pass==="GucluYapi2026"){isAdmin=true;localStorage.setItem("isAdmin","1");alert("Admin modu açıldı");loadReviews();}else{alert("Hatalı şifre");}}});
+
+    function stars(rating){return "⭐".repeat(Number(rating)||0);}
+    function escapeHtml(text){return String(text).replace(/[&<>'"]/g,function(char){return {"&":"&amp;","<":"&lt;",">":"&gt;","'":"&#039;","\"":"&quot;"}[char];});}
+
+    async function submitReview(){
+      const name=document.getElementById("name").value.trim();
+      const comment=document.getElementById("comment").value.trim();
+      const rating=Number(document.getElementById("rating").value);
+      const message=document.getElementById("message");
+      if(!name||!comment){message.style.color="red";message.innerText="Lütfen ad ve yorum kısmını doldurun!";return;}
+      try{await db.collection("reviews").add({name,comment,rating,createdAt:new Date(),date:new Date().toLocaleDateString("tr-TR")});await sendReviewEmail(name,rating,comment);message.style.color="green";message.innerText="Yorumunuz gönderildi!";document.getElementById("name").value="";document.getElementById("comment").value="";document.getElementById("rating").value="5";loadReviews();}catch(e){console.error(e);message.style.color="red";message.innerText="Hata oluştu!";}
+    }
+
+    async function loadReviews(){
+      const list=document.getElementById("reviewsList");
+      const ratingSummary=document.getElementById("ratingSummary");
+      const ratingCount=document.getElementById("ratingCount");
+      list.innerHTML="";let total=0;let count=0;
+      try{const snap=await db.collection("reviews").orderBy("createdAt","desc").get();snap.forEach(doc=>{const data=doc.data();const id=doc.id;const rating=Number(data.rating)||0;total+=rating;count++;const card=document.createElement("div");card.className="review-card";card.innerHTML=`<h4>${escapeHtml(data.name||"Misafir")}</h4><div style="color:#f0c000;font-size:18px">${stars(rating)}</div><p>${escapeHtml(data.comment||"")}</p><small>📅 ${escapeHtml(data.date||"")}</small>${data.reply?`<div style="margin-top:12px;padding:12px;background:#f5f5f5;border-left:4px solid #111;border-radius:10px"><b>GÜÇLÜ YAPI:</b> ${escapeHtml(data.reply)}</div>`:""}${isAdmin?`<div style="margin-top:12px"><textarea id="reply-${id}" placeholder="Yanıt yaz..." style="width:100%;padding:10px;border:1px solid #ccc;border-radius:10px;min-height:80px"></textarea><button class="btn btn-dark" onclick="replyReview('${id}')">Yanıtla</button><button class="btn" style="background:#d90000;color:white" onclick="deleteReview('${id}')">Yorumu Sil</button></div>`:""}`;list.appendChild(card);});const avg=count?(total/count).toFixed(1):0;ratingSummary.innerText=count?`${avg} / 5 ⭐`:"Henüz puan yok";ratingCount.innerText=count?`${count} yorum`:"";}catch(e){console.error(e);list.innerHTML="<p style='text-align:center;color:red'>Yorumlar yüklenemedi.</p>";}
+    }
+
+    async function replyReview(id){if(!isAdmin)return alert("Bu işlemi sadece admin yapabilir");const textarea=document.getElementById(`reply-${id}`);const reply=textarea.value.trim();if(!reply)return alert("Yanıt boş olamaz");await db.collection("reviews").doc(id).update({reply});loadReviews();}
+    async function deleteReview(id){if(!isAdmin)return alert("Bu işlemi sadece admin yapabilir");if(!confirm("Bu yorumu silmek istiyor musun?"))return;await db.collection("reviews").doc(id).delete();loadReviews();}
+
+    function buildOfferText(){const name=document.getElementById("offerName").value.trim();const phone=document.getElementById("offerPhone").value.trim();const service=document.getElementById("offerService").value;const location=document.getElementById("offerLocation").value.trim();const note=document.getElementById("offerNote").value.trim();const lines=["Merhaba, hızlı teklif almak istiyorum.","","Ad Soyad: "+name,"Telefon: "+phone,"Hizmet: "+service,location?"Konum: "+location:"",note?"Not: "+note:""];return encodeURIComponent(lines.filter(Boolean).join("\n"));}
+    function openServiceModal(title,text,img,details){
+      document.getElementById('serviceModalTitle').innerText = title;
+      document.getElementById('serviceModalText').innerText = text;
+      document.getElementById('serviceModalImage').style.backgroundImage = `url('${img}')`;
+      const detailBox = document.getElementById('serviceModalDetails');
+      detailBox.innerHTML = '';
+      (details || []).forEach(item=>{
+        const div = document.createElement('div');
+        div.className = 'service-detail-item';
+        div.innerText = '✔ ' + item;
+        detailBox.appendChild(div);
+      });
+      document.getElementById('serviceModal').style.display = 'flex';
+    }
+
+    function closeServiceModal(){
+      document.getElementById('serviceModal').style.display = 'none';
+    }
+
+    function openOfferModal(){const name=document.getElementById("offerName").value.trim();const phone=document.getElementById("offerPhone").value.trim();const msg=document.getElementById("offerMsg");if(!name||!phone){msg.style.color="red";msg.innerText="Lütfen ad ve telefon bilgisini girin!";return;}msg.style.color="green";msg.innerText="Numara seçiniz...";document.getElementById("offerModal").style.display="flex";}
+    function closeOfferModal(){document.getElementById("offerModal").style.display="none";}
+    function sendOfferTo(phoneNumber){const url="https://api.whatsapp.com/send?phone="+phoneNumber+"&text="+buildOfferText();closeOfferModal();window.location.href=url;}
+    function openImage(src){document.getElementById("modalImage").src=src;document.getElementById("imageModal").style.display="flex";}
+    function closeImage(){document.getElementById("imageModal").style.display="none";document.getElementById("modalImage").src="";}
+    function animateCounters(){
+      document.querySelectorAll('.stat strong').forEach(counter=>{
+        if(counter.dataset.done) return;
+        const text = counter.innerText;
+        const target = Number(text.replace(/\D/g,''));
+        if(!target) return;
+        counter.dataset.done = '1';
+        counter.classList.add('counting');
+        let current = 0;
+        const step = Math.max(1, Math.ceil(target / 45));
+        const timer = setInterval(()=>{
+          current += step;
+          if(current >= target){
+            current = target;
+            clearInterval(timer);
+            setTimeout(()=>counter.classList.remove('counting'), 500);
+          }
+          const suffix = text.includes('+') ? '+' : '';
+          const prefix = text.includes('%') ? '%' : '';
+          counter.innerText = prefix + current + suffix;
+        }, 28);
+      });
+    }
+
+    function premiumMouseMove(e){
+      if(window.innerWidth < 900) return;
+      document.querySelectorAll('.hero-card,.service,.stat,.step,.brand,.contact-card').forEach(card=>{
+        const rect = card.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+        const centerX = rect.width / 2;
+        const centerY = rect.height / 2;
+        const rotateX = ((y - centerY) / centerY) * -4;
+        const rotateY = ((x - centerX) / centerX) * 4;
+        card.style.transform = `perspective(900px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-3px)`;
+      });
+    }
+
+    function resetPremiumCards(){
+      document.querySelectorAll('.hero-card,.service,.stat,.step,.brand,.contact-card').forEach(card=>{
+        card.style.transform = '';
+      });
+    }
+
+    document.addEventListener('mousemove', premiumMouseMove);
+    document.addEventListener('mouseleave', resetPremiumCards);
+
+    function revealOnScroll(){document.querySelectorAll('.reveal').forEach(item=>{const top=item.getBoundingClientRect().top;if(top<window.innerHeight-80){item.classList.add('visible');}});animateCounters();}
+    function toggleMenu(){document.getElementById('mobileNav').classList.toggle('active');}
+    document.querySelectorAll('#mobileNav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('mobileNav').classList.remove('active')));
+    window.addEventListener('scroll',revealOnScroll);
+    window.addEventListener('load',()=>{revealOnScroll();setTimeout(()=>{const l=document.getElementById('loader');if(l){l.style.opacity='0';l.style.transition='.4s';setTimeout(()=>l.remove(),450)}},450)});
+    
+    // ===== GARANTİ HİZMET POPUP SİSTEMİ =====
+    const serviceInfo = {
+      "Dış Cephe Boya": {
+        img: "https://images.unsplash.com/photo-1503387762-592deb58ef4e5?auto=format&fit=crop&w=1200&q=85",
+        text: "Dış cephe boya uygulaması; yüzey hazırlığı, tamirat, astar ve son kat boya işlemleriyle binanın hem estetik görünümünü hem de dış etkenlere karşı dayanımını artırır.",
+        details: ["Yüzey temizliği ve tamirat", "Astar uygulaması", "2 kat dış cephe boya", "Renk seçimi desteği"]
+      },
+      "Mantolama": {
+        img: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=85",
+        text: "Mantolama uygulaması; binada ısı kaybını azaltır, enerji tasarrufu sağlar ve dış cepheyi daha dayanıklı hale getirir. Doğru uygulama ile bina hem korunur hem de daha modern görünür.",
+        details: ["Isı yalıtım levhası uygulaması", "Fileli sıva sistemi", "Dekoratif kaplama", "Enerji tasarrufu"]
+      },
+      "Fileli Sıva": {
+        img: "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1200&q=85",
+        text: "Fileli sıva uygulaması; cephedeki yüzeyi güçlendirir, çatlak riskini azaltır ve boya ya da dekoratif kaplama öncesi sağlam bir altyapı oluşturur.",
+        details: ["PVC file uygulaması", "Köşe koruma profilleri", "Yüzey güçlendirme", "Düzgün son kat altyapısı"]
+      },
+      "İzolasyon": {
+        img: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
+        text: "İzolasyon uygulamaları; çatı, teras ve su alanlarında yapıyı nem, su ve dış etkenlere karşı korumak için yapılır. Doğru izolasyon uzun vadede büyük masrafların önüne geçer.",
+        details: ["Çatı izolasyonu", "Teras yalıtımı", "Sürme izolasyon", "Su sızıntılarına karşı koruma"]
+      },
+      "İç Cephe Boya": {
+        img: "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=85",
+        text: "İç cephe boya uygulaması; daire, merdiven boşluğu ve ortak alanlarda yüzey hazırlığı, tamirat ve kaliteli boya uygulamasıyla temiz ve ferah alanlar oluşturur.",
+        details: ["Duvar tamiratı", "Astar uygulaması", "Silinebilir boya seçenekleri", "Temiz teslim"]
+      },
+      "Tadilat & Tamirat": {
+        img: "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1200&q=85",
+        text: "Tadilat ve tamirat işleri; apartman, site ve bireysel yapılarda bozulan, yıpranan veya yenilenmesi gereken alanların düzenli ve kaliteli şekilde onarılmasını kapsar.",
+        details: ["Sıva ve yüzey tamiratı", "Ortak alan yenileme", "Çatı ve cephe onarımları", "Düzenli iş teslimi"]
+      }
+    };
+
+    function ensureServiceModal(){
+      if(document.getElementById('serviceModal')) return;
+
+      const modal = document.createElement('div');
+      modal.id = 'serviceModal';
+      modal.className = 'service-modal';
+      modal.innerHTML = `
+        <div class="service-modal-content" onclick="event.stopPropagation()">
+          <span class="service-modal-close" onclick="closeServiceModal()">&times;</span>
+          <div class="service-modal-top" id="serviceModalImage">
+            <div class="service-modal-title">
+              <span>GÜÇLÜ YAPI HİZMETİ</span>
+              <h2 id="serviceModalTitle">Hizmet</h2>
+            </div>
+          </div>
+          <div class="service-modal-body">
+            <p id="serviceModalText"></p>
+            <div class="service-detail-grid" id="serviceModalDetails"></div>
+            <div class="service-modal-actions">
+              <a class="btn btn-gold" href="#teklifal" onclick="closeServiceModal()">📞 Bu Hizmet İçin Teklif Al</a>
+              <a class="btn btn-green" href="https://wa.me/905013242145" target="_blank">💬 WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      `;
+      modal.addEventListener('click', closeServiceModal);
+      document.body.appendChild(modal);
+    }
+
+    function openServiceModal(title){
+      ensureServiceModal();
+      const info = serviceInfo[title];
+      if(!info) return;
+
+      document.getElementById('serviceModalTitle').innerText = title;
+      document.getElementById('serviceModalText').innerText = info.text;
+      document.getElementById('serviceModalImage').style.backgroundImage = `url('${info.img}')`;
+
+      const detailBox = document.getElementById('serviceModalDetails');
+      detailBox.innerHTML = '';
+      info.details.forEach(item=>{
+        const div = document.createElement('div');
+        div.className = 'service-detail-item';
+        div.innerText = '✔ ' + item;
+        detailBox.appendChild(div);
+      });
+
+      document.getElementById('serviceModal').style.display = 'flex';
+    }
+
+    function closeServiceModal(){
+      const modal = document.getElementById('serviceModal');
+      if(modal) modal.style.display = 'none';
+    }
+
+    function initServiceCards(){
+      document.querySelectorAll('#hizmetler .service').forEach(card=>{
+        const titleEl = card.querySelector('h3');
+        if(!titleEl) return;
+        const title = titleEl.innerText.trim();
+        if(!serviceInfo[title]) return;
+        card.style.cursor = 'pointer';
+        card.onclick = function(){ openServiceModal(title); };
+      });
+    }
+
+    initServiceCards();
+    loadReviews();
+  </script>
+
+
+<!-- GARANTİ HİZMET KARTI POPUP SİSTEMİ - ÇAKIŞMAZ -->
+<script>
+(function(){
+  const hizmetler = {
+
+  "Mantolama": {
+    img:"https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=85",
+    text:"Mantolama uygulaması; binanın ısı kaybını azaltmak, enerji tasarrufu sağlamak ve dış cepheyi korumak amacıyla yapılan profesyonel ısı yalıtım sistemidir.",
+    list:[
+      "Çalışma yapılacak yüzey kontrol edilir",
+      "Kabarmış ve dökülme riski olan alanlara raspa yapılır",
+      "Yüzeye çentik (çertik) uygulaması yapılır",
+      "Brüt beton astarı uygulanır",
+      "Mantolama levhaları yüzeye yapıştırılır",
+      "Dübelleme işlemi yapılır",
+      "PVC köşe profilleri uygulanır",
+      "Fileli sıva sistemi uygulanır",
+      "Dekoratif kaplama yapılır",
+      "1 kat astar uygulanır",
+      "2 kat dış cephe boya uygulanır"
+    ]
+  },
+
+  "Fileli Sıva": {
+    img:"https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1200&q=85",
+    text:"Fileli sıva uygulaması; dış cephede çatlak oluşumunu azaltmak, yüzeyi güçlendirmek ve düzgün bir kaplama altyapısı oluşturmak için uygulanır.",
+    list:[
+      "Eski ve zayıf yüzeyler temizlenir",
+      "Gerekli alanlara raspa yapılır",
+      "Yüzeye çentik uygulaması yapılır",
+      "Brüt beton astarı uygulanır",
+      "PVC fileli köşe profilleri uygulanır",
+      "Elyaf katkılı sıva uygulanır",
+      "Cephe filesi sıva içine gömülür",
+      "Yüzey mastarlanarak düzeltilir",
+      "Kuruma sonrası dekoratif kaplama altyapısı hazırlanır"
+    ]
+  },
+
+  "Dış Cephe Boya": {
+    img:"https://images.unsplash.com/photo-1503387762-592deb58ef4e5?auto=format&fit=crop&w=1200&q=85",
+    text:"Dış cephe boya uygulaması; binanın estetik görünümünü yenilemek ve dış hava şartlarına karşı koruma sağlamak amacıyla uygulanır.",
+    list:[
+      "Yüzey kontrolü yapılır",
+      "Kabaran boya ve sıvalar temizlenir",
+      "Gerekli tamiratlar yapılır",
+      "Yüzey zımpara ve temizliği yapılır",
+      "Dolgulu astar uygulanır",
+      "2 kat dış cephe boya uygulanır",
+      "Detay ve son kontroller tamamlanır"
+    ]
+  },
+
+  "İzolasyon": {
+    img:"https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85",
+    text:"İzolasyon uygulamaları; çatılarda, teraslarda ve su alan bölgelerde yapıyı suya ve neme karşı korumak amacıyla yapılır.",
+    list:[
+      "Yüzey temizliği yapılır",
+      "Eski izolasyon kontrol edilir",
+      "Çatlak ve bozuk alanlar tamir edilir",
+      "İzolasyon astarı uygulanır",
+      "Sürme izolasyon veya membran uygulanır",
+      "Detay bölgeler güçlendirilir",
+      "Su testleri ve son kontroller yapılır"
+    ]
+  },
+
+  "İç Cephe Boya": {
+    img:"https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=85",
+    text:"İç cephe boya uygulaması; daire, merdiven boşluğu ve ortak alanlarda temiz ve profesyonel görünüm oluşturmak amacıyla yapılır.",
+    list:[
+      "Yüzey kontrolü yapılır",
+      "Çatlak ve bozuk alanlar tamir edilir",
+      "Zımpara işlemleri yapılır",
+      "Astar uygulanır",
+      "2 kat iç cephe boya uygulanır",
+      "Detay ve son kontroller yapılır"
+    ]
+  },
+
+  "Tadilat & Tamirat": {
+    img:"https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1200&q=85",
+    text:"Tadilat ve tamirat uygulamaları; apartman ve yapılarda oluşan hasarların profesyonel şekilde yenilenmesi amacıyla yapılır.",
+    list:[
+      "Hasarlı alanlar kontrol edilir",
+      "Gerekli kırım ve söküm işlemleri yapılır",
+      "Tamirat ve sıva işlemleri uygulanır",
+      "Yüzey düzenlemeleri yapılır",
+      "Boya ve son kat uygulamaları tamamlanır",
+      "Genel temizlik ve teslim yapılır"
+    ]
+  }
+
+};
+
+  function modalOlustur(){
+    if(document.getElementById("garantiHizmetModal")) return;
+
+    const style = document.createElement("style");
+    style.innerHTML = `
+      #garantiHizmetModal{
+        position:fixed!important;
+        inset:0!important;
+        background:rgba(0,0,0,.82)!important;
+        display:none;
+        align-items:center!important;
+        justify-content:center!important;
+        z-index:999999!important;
+        padding:20px!important;
+        backdrop-filter:blur(10px)!important;
+      }
+      .garanti-modal-box{
+        width:100%!important;
+        max-width:850px!important;
+        background:#fff!important;
+        border-radius:34px!important;
+        overflow:hidden!important;
+        box-shadow:0 40px 110px rgba(0,0,0,.45)!important;
+        animation:garantiPopup .25s ease!important;
+        position:relative!important;
+      }
+      @keyframes garantiPopup{from{transform:scale(.92);opacity:0}to{transform:scale(1);opacity:1}}
+      .garanti-modal-img{
+        height:290px!important;
+        background:center/cover no-repeat!important;
+        position:relative!important;
+      }
+      .garanti-modal-img:after{
+        content:"";
+        position:absolute;
+        inset:0;
+        background:linear-gradient(180deg,rgba(0,0,0,.10),rgba(0,0,0,.75));
+      }
+      .garanti-close{
+        position:absolute!important;
+        top:18px!important;
+        right:22px!important;
+        z-index:5!important;
+        width:46px!important;
+        height:46px!important;
+        border-radius:50%!important;
+        border:1px solid rgba(255,255,255,.25)!important;
+        background:rgba(0,0,0,.62)!important;
+        color:#fff!important;
+        font-size:34px!important;
+        cursor:pointer!important;
+        display:grid!important;
+        place-items:center!important;
+      }
+      .garanti-title{
+        position:absolute!important;
+        left:30px!important;
+        bottom:26px!important;
+        color:#fff!important;
+        z-index:4!important;
+      }
+      .garanti-title span{
+        display:inline-flex!important;
+        background:linear-gradient(135deg,#f4c430,#ffe48a)!important;
+        color:#111!important;
+        padding:8px 13px!important;
+        border-radius:999px!important;
+        font-weight:1000!important;
+        margin-bottom:10px!important;
+      }
+      .garanti-title h2{
+        margin:0!important;
+        font-size:42px!important;
+        letter-spacing:-1px!important;
+      }
+      .garanti-body{padding:30px!important;}
+      .garanti-body p{font-size:17px!important;line-height:1.8!important;color:#4b5563!important;margin-top:0!important;}
+      .garanti-list{display:grid!important;grid-template-columns:repeat(2,1fr)!important;gap:14px!important;margin:20px 0!important;}
+      .garanti-list div{background:#f7f7f7!important;border-left:5px solid #f4c430!important;border-radius:18px!important;padding:15px!important;font-weight:900!important;color:#333!important;}
+      .garanti-actions{display:flex!important;gap:12px!important;flex-wrap:wrap!important;margin-top:18px!important;}
+      .garanti-btn{display:inline-flex!important;align-items:center!important;justify-content:center!important;padding:14px 20px!important;border-radius:999px!important;font-weight:1000!important;text-decoration:none!important;box-shadow:0 14px 32px rgba(0,0,0,.16)!important;}
+      .garanti-gold{background:linear-gradient(135deg,#f4c430,#ffe48a)!important;color:#111!important;}
+      .garanti-green{background:#25d366!important;color:white!important;}
+      @media(max-width:650px){.garanti-modal-img{height:230px!important}.garanti-title h2{font-size:31px!important}.garanti-list{grid-template-columns:1fr!important}.garanti-actions .garanti-btn{width:100%!important}}
+    `;
+    document.head.appendChild(style);
+
+    const modal = document.createElement("div");
+    modal.id = "garantiHizmetModal";
+    modal.innerHTML = `
+      <div class="garanti-modal-box" onclick="event.stopPropagation()">
+        <button class="garanti-close" type="button">&times;</button>
+        <div class="garanti-modal-img" id="garantiModalImg">
+          <div class="garanti-title">
+            <span>GÜÇLÜ YAPI HİZMETİ</span>
+            <h2 id="garantiModalTitle">Hizmet</h2>
+          </div>
+        </div>
+        <div class="garanti-body">
+          <p id="garantiModalText"></p>
+          <div class="garanti-list" id="garantiModalList"></div>
+          <div class="garanti-actions">
+            <a class="garanti-btn garanti-gold" href="#teklifal">📞 Bu Hizmet İçin Teklif Al</a>
+            <a class="garanti-btn garanti-green" href="https://wa.me/905013242145" target="_blank">💬 WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    `;
+
+    modal.addEventListener("click", modalKapat);
+    modal.querySelector(".garanti-close").addEventListener("click", modalKapat);
+    modal.querySelector(".garanti-gold").addEventListener("click", modalKapat);
+    document.body.appendChild(modal);
+  }
+
+  function modalAc(baslik){
+    modalOlustur();
+    const bilgi = hizmetler[baslik];
+    if(!bilgi) return;
+
+    document.getElementById("garantiModalTitle").innerText = baslik;
+    document.getElementById("garantiModalText").innerText = bilgi.text;
+    document.getElementById("garantiModalImg").style.backgroundImage = `url('${bilgi.img}')`;
+
+    const liste = document.getElementById("garantiModalList");
+    liste.innerHTML = "";
+    bilgi.list.forEach(madde=>{
+      const div = document.createElement("div");
+      div.innerText = "✔ " + madde;
+      liste.appendChild(div);
+    });
+
+    document.getElementById("garantiHizmetModal").style.display = "flex";
+  }
+
+  function modalKapat(){
+    const modal = document.getElementById("garantiHizmetModal");
+    if(modal) modal.style.display = "none";
+  }
+
+  document.addEventListener("click", function(e){
+    const kart = e.target.closest("#hizmetler .service");
+    if(!kart) return;
+
+    const baslikEl = kart.querySelector("h3");
+    if(!baslikEl) return;
+
+    const baslik = baslikEl.innerText.trim();
+    if(!hizmetler[baslik]) return;
+
+    e.preventDefault();
+    e.stopPropagation();
+    modalAc(baslik);
+  }, true);
+
+  document.addEventListener("DOMContentLoaded", function(){
+    modalOlustur();
+    document.querySelectorAll("#hizmetler .service").forEach(kart=>{
+      kart.style.cursor = "pointer";
+    });
+  });
+})();
+</script>
+
+</body>
+</html>
